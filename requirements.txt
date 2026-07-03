@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+fastmcp
+sqlalchemy
+httpx
+python-dotenv
+pydantic
+pydantic-settings
+pytest
+pytest-asyncio
